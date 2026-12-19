@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Chai &amp; Crumbs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Chai &amp; Crumbs</a>
+      <button type="button" id="menu-toggle" class="icon-btn" aria-label="Toggle navigation menu" aria-expanded="false">Menu</button>
+      <nav id="main-nav" class="main-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="gallery.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="theme-toggle" class="theme-btn" aria-label="Toggle dark mode">Dark Mode</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-intro">
+      <h1>Our Story &amp; Craft</h1>
+      <p class="lead">Started as a weekend sourdough experiment in 2021, Chai &amp; Crumbs grew into a community gathering spot built around honest ingredients and patient baking.</p>
+      <img src="images/about-team.svg" alt="Chai and Crumbs kitchen illustration" class="banner-img">
+    </section>
+
+    <section class="section">
+      <h2>What We Stand For</h2>
+      <ul class="feature-list">
+        <li><strong>Local Sourcing:</strong> We partner with regional dairy farms and stone-mill flour suppliers across Punjab and Potohar.</li>
+        <li><strong>Slow Fermentation:</strong> Our sourdough starters rest for at least 24 hours for natural flavor and digestibility.</li>
+        <li><strong>Low Waste:</strong> Unsold evening loaves are donated daily to local community shelters.</li>
+      </ul>
+      <p>Read more about traditional baking science on <a href="https://en.wikipedia.org/wiki/Sourdough" target="_blank" rel="noopener noreferrer">Wikipedia&rsquo;s Sourdough guide</a>.</p>
+    </section>
+
+    <section id="team" class="section">
+      <h2>Meet the Bakers</h2>
+      <div class="grid-three">
+        <article class="card">
+          <h3>Ayesha Khan</h3>
+          <p>Head Baker &amp; Founder. Specializes in naturally leavened breads and seasonal fruit tarts.</p>
+        </article>
+        <article class="card">
+          <h3>Bilal Ahmed</h3>
+          <p>Pastry Chef. Leads our laminated croissant and cardamom bun program every morning.</p>
+        </article>
+        <article class="card">
+          <h3>Sana Tariq</h3>
+          <p>Tea &amp; Coffee Bar Lead. Curates spice blends, matcha pours, and cold brew recipes.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> Chai &amp; Crumbs Bakery &amp; Tea Cafe, Islamabad.</p>
+      <p>
+        <a href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">W3C Validator</a>
+        &bull;
+        <button type="button" id="back-to-top" class="link-btn">Back to top</button>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

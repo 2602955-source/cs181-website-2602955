@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Chai &amp; Crumbs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Chai &amp; Crumbs</a>
+      <button type="button" id="menu-toggle" class="icon-btn" aria-label="Toggle navigation menu" aria-expanded="false">Menu</button>
+      <nav id="main-nav" class="main-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="theme-toggle" class="theme-btn" aria-label="Toggle dark mode">Dark Mode</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Warm Bread, Spiced Chai &amp; Calm Mornings</h1>
+        <p class="lead">Chai &amp; Crumbs is an independent neighborhood bakery in F-12, Islamabad, crafting slow-fermented sourdough, flaky pastries, and small-batch teas every morning.</p>
+        <p>
+          <a href="gallery.html" class="btn">Explore Our Menu</a>
+          <a href="#hours" class="btn btn-secondary">Opening Hours</a>
+        </p>
+      </div>
+      <div class="hero-media">
+        <img src="images/hero-bakery.svg" alt="Chai and Crumbs bakery banner illustration">
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Why Neighbors Love Us</h2>
+      <div class="grid-three">
+        <article class="card">
+          <h3>Baked Before Dawn</h3>
+          <p>Every loaf and pastry leaves our deck oven at 7:00 AM using local flour, cultured butter, and zero artificial preservatives.</p>
+        </article>
+        <article class="card">
+          <h3>Single-Origin Tea &amp; Coffee</h3>
+          <p>From cardamom-infused masala chai to 18-hour cold brew, every cup is steeped to order.</p>
+        </article>
+        <article class="card">
+          <h3>Study &amp; Work Friendly</h3>
+          <p>Quiet wooden tables, reliable Wi-Fi, and warm lighting make us a favorite stop for students and creatives.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="hours" class="section">
+      <h2>Weekly Opening Hours</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Opening Time</th>
+              <th>Closing Time</th>
+              <th>Special Note</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Monday &ndash; Thursday</td>
+              <td>7:30 AM</td>
+              <td>10:00 PM</td>
+              <td>Fresh sourdough out at 8:00 AM</td>
+            </tr>
+            <tr>
+              <td>Friday</td>
+              <td>7:30 AM</td>
+              <td>11:00 PM</td>
+              <td>Closed briefly 1:00 PM &ndash; 2:15 PM</td>
+            </tr>
+            <tr>
+              <td>Saturday &ndash; Sunday</td>
+              <td>8:30 AM</td>
+              <td>11:30 PM</td>
+              <td>Weekend brunch pastries available</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> Chai &amp; Crumbs Bakery &amp; Tea Cafe, Islamabad.</p>
+      <p>
+        <a href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">W3C Validator</a>
+        &bull;
+        <button type="button" id="back-to-top" class="link-btn">Back to top</button>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

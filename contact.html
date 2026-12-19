@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Chai &amp; Crumbs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Chai &amp; Crumbs</a>
+      <button type="button" id="menu-toggle" class="icon-btn" aria-label="Toggle navigation menu" aria-expanded="false">Menu</button>
+      <nav id="main-nav" class="main-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Menu</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="theme-toggle" class="theme-btn" aria-label="Toggle dark mode">Dark Mode</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-intro">
+      <h1>Get in Touch</h1>
+      <p class="lead">Pre-order a celebration cake, book a table for your study group, or send us feedback using the form below.</p>
+    </section>
+
+    <section class="section contact-layout">
+      <form id="contact-form" class="card form-card" novalidate>
+        <h2>Send Us a Message</h2>
+
+        <div class="form-group">
+          <label for="full-name">Full Name</label>
+          <input type="text" id="full-name" name="fullName" required placeholder="e.g. Ali Raza">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required placeholder="you@example.com">
+        </div>
+
+        <div class="form-group">
+          <label for="inquiry-type">Inquiry Type</label>
+          <select id="inquiry-type" name="inquiryType" required>
+            <option value="">-- Choose an option --</option>
+            <option value="Pre-order">Bakery Pre-order</option>
+            <option value="Catering">Event Catering</option>
+            <option value="Feedback">General Feedback</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required placeholder="Tell us how we can help..."></textarea>
+        </div>
+
+        <button type="submit" class="btn">Send Message</button>
+        <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+      </form>
+
+      <aside class="card">
+        <h2>Visit Us</h2>
+        <p><strong>Address:</strong> Street 14, Sector F-12, Islamabad</p>
+        <p><strong>Phone:</strong> +92 51 555 0148</p>
+        <p><strong>Email:</strong> hello@chaiandcrumbs.example</p>
+        <p>Jump back to our <a href="index.html#hours">opening hours</a> before stopping by.</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> Chai &amp; Crumbs Bakery &amp; Tea Cafe, Islamabad.</p>
+      <p>
+        <a href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">W3C Validator</a>
+        &bull;
+        <button type="button" id="back-to-top" class="link-btn">Back to top</button>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

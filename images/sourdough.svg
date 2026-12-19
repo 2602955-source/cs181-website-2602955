@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <rect width="600" height="400" fill="#92400e"/>
+  <circle cx="520" cy="70" r="90" fill="#fde68a" opacity="0.12"/>
+  <circle cx="80" cy="340" r="110" fill="#fde68a" opacity="0.10"/>
+  <rect x="40" y="40" width="520" height="320" rx="16" fill="none" stroke="#fde68a" stroke-width="2" opacity="0.35"/>
+  <text x="300" y="190" font-family="Georgia, serif" font-size="38" font-weight="bold" fill="#fde68a" text-anchor="middle">Artisan Sourdough</text>
+  <text x="300" y="235" font-family="Arial, sans-serif" font-size="20" fill="#fde68a" opacity="0.9" text-anchor="middle">Crusty & Warm</text>
+</svg>

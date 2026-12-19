@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Chai &amp; Crumbs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Chai &amp; Crumbs</a>
+      <button type="button" id="menu-toggle" class="icon-btn" aria-label="Toggle navigation menu" aria-expanded="false">Menu</button>
+      <nav id="main-nav" class="main-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html" class="active">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="theme-toggle" class="theme-btn" aria-label="Toggle dark mode">Dark Mode</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-intro">
+      <h1>Bakery &amp; Tea Menu</h1>
+      <p class="lead">Filter by category or search by name to find your next favorite bake or drink. Items are loaded dynamically from <code>data/items.json</code>.</p>
+    </section>
+
+    <section class="section">
+      <div class="controls">
+        <div class="filter-buttons" role="group" aria-label="Filter menu by category">
+          <button type="button" class="filter-btn active" data-category="All">All</button>
+          <button type="button" class="filter-btn" data-category="Bread">Bread</button>
+          <button type="button" class="filter-btn" data-category="Pastry">Pastry</button>
+          <button type="button" class="filter-btn" data-category="Dessert">Dessert</button>
+          <button type="button" class="filter-btn" data-category="Beverage">Beverage</button>
+        </div>
+        <div class="search-box">
+          <label for="search-input" class="sr-only">Search menu items</label>
+          <input type="search" id="search-input" placeholder="Search items (e.g. chai, tart)...">
+        </div>
+      </div>
+
+      <p id="menu-status" class="status-text" aria-live="polite"></p>
+      <div id="menu-grid" class="grid-three"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> Chai &amp; Crumbs Bakery &amp; Tea Cafe, Islamabad.</p>
+      <p>
+        <a href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">W3C Validator</a>
+        &bull;
+        <button type="button" id="back-to-top" class="link-btn">Back to top</button>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

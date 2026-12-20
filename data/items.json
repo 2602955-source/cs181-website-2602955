@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Artisan Sourdough Loaf",
+    "category": "Bread",
+    "price": 650,
+    "description": "Slow-fermented 24-hour country loaf with a crisp crust and soft crumb.",
+    "image": "images/sourdough.svg"
+  },
+  {
+    "id": 2,
+    "name": "Cardamom Swirl Bun",
+    "category": "Pastry",
+    "price": 320,
+    "description": "Soft brioche dough braided with freshly ground green cardamom and brown sugar.",
+    "image": "images/cardamom-bun.svg"
+  },
+  {
+    "id": 3,
+    "name": "Spiced Masala Chai",
+    "category": "Beverage",
+    "price": 280,
+    "description": "Assam tea simmered with ginger, cinnamon, cloves, and steamed whole milk.",
+    "image": "images/masala-chai.svg"
+  },
+  {
+    "id": 4,
+    "name": "Dark Chocolate Tart",
+    "category": "Dessert",
+    "price": 490,
+    "description": "Silky 70% dark chocolate ganache set in a toasted almond butter shell.",
+    "image": "images/chocolate-tart.svg"
+  },
+  {
+    "id": 5,
+    "name": "Classic Butter Croissant",
+    "category": "Pastry",
+    "price": 350,
+    "description": "Laminated French-style pastry with golden, flaky layers and rich butter aroma.",
+    "image": "images/croissant.svg"
+  },
+  {
+    "id": 6,
+    "name": "Iced Matcha Latte",
+    "category": "Beverage",
+    "price": 450,
+    "description": "Ceremonial-grade Japanese matcha whisked over chilled milk and light honey.",
+    "image": "images/matcha-latte.svg"
+  },
+  {
+    "id": 7,
+    "name": "Pistachio Rose Cake",
+    "category": "Dessert",
+    "price": 520,
+    "description": "Moist crushed pistachio sponge finished with subtle rosewater cream glaze.",
+    "image": "images/pistachio-cake.svg"
+  },
+  {
+    "id": 8,
+    "name": "Cold Brew Coffee",
+    "category": "Beverage",
+    "price": 400,
+    "description": "Small-batch medium roast steeped for 18 hours for a smooth, low-acid finish.",
+    "image": "images/cold-brew.svg"
+  }
+]
